@@ -28,7 +28,7 @@ In this unplugged lesson, students explore how computing devices communicate acr
 
 ## Learning Objectives
 
-> [!abstract] The students will be able to . . .
+> The students will be able to . . .
 > 1. Describe the difference between a direct communication link and a network.
 > 2. Model how computing devices send, route, and reassemble packets to receive full messages or files.
 > 3. Categorize daily digital activities into tasks that require Internet access, tasks that can operate over a local area network, and tasks that operate offline.
