@@ -70,11 +70,11 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. {{Setup instruction —
 
 ## Lesson Outline
 
-| # | Activity | Annotations & Notes |
-| --- | --- | --- |
-| 1 | **{{Activity One Name}} ({{XX min}}):** Lorem ipsum dolor sit amet consectetur adipiscing elit. Students respond to the following prompts:<br><br>> [!question] {{Prompt Set Title}}<br>> 1. {{Prompt one?}}<br>> 2. {{Prompt two?}}<br>> 3. {{Prompt three?}}<br><br>{{Follow-up instruction, e.g. ask 2-3 students to share out.}} | {{Facilitator note — background info, links, or research to reference.}} |
-| 2 | **{{Activity Two Name}} ({{XX min}}):** Students open [[{{Tool Name}}]] and begin {{task}}, using {{artifact}} as a guide.<br><br>Remind students of best practices from [[{{Prior Session Link}}]]. | {{Differentiation note — e.g. alternative approach if primary method is unavailable.}} |
-| 3 | **Journal Reflection ({{XX min}}):** Students respond to the journal prompt below:<br><br>> [!example] Reflection Prompt<br>> {{Reflection question — Lorem ipsum dolor sit amet.}} | |
+| #   | Activity                                                                                                                                                                                                                                                                                                                             | Annotations & Notes                                                                    |
+| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------- |
+| 1   | **{{Activity One Name}} ({{XX min}}):** Lorem ipsum dolor sit amet consectetur adipiscing elit. Students respond to the following prompts:<br><br>> [!question] {{Prompt Set Title}}<br>> 1. {{Prompt one?}}<br>> 2. {{Prompt two?}}<br>> 3. {{Prompt three?}}<br><br>{{Follow-up instruction, e.g. ask 2-3 students to share out.}} | {{Facilitator note — background info, links, or research to reference.}}               |
+| 2   | **{{Activity Two Name}} ({{XX min}}):** Students open [[{{Tool Name}}]] and begin {{task}}, using {{artifact}} as a guide.<br><br>Remind students of best practices from [[{{Prior Session Link}}]].                                                                                                                                 | {{Differentiation note — e.g. alternative approach if primary method is unavailable.}} |
+| 3   | **Journal Reflection ({{XX min}}):** Students respond to the journal prompt below:<br><br>> [!example] Reflection Prompt<br>> {{Reflection question — Lorem ipsum dolor sit amet.}}                                                                                                                                                  |                                                                                        |
 
 ---
 
