@@ -175,6 +175,8 @@ The `::pdf` directive allows the user to include an embedded PDF document after 
 
 Idiomatically, contributors should refer to the PDF by its relative path, and locate the PDF file alongside the `.md` file that references it. For example, if you had a lesson plan called `lesson.md` inside of a group as shown below:
 
+To render an element as an embedded PDF alone, use the `file` frontmatter field instead.
+
 ```
 example-folder
 |_ meta.md
