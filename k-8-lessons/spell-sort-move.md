@@ -13,7 +13,7 @@ tags:
 
 by Michelle Pealo
 
-`⬡ Subject/Topic: Algorithms & Programming` · `⬡ Duration: 45 min` · `⬡ Grade Band: 1'
+`⬡ Subject/Topic: Algorithms & Programming` · `⬡ Duration: 45 min` · `⬡ Grade Band: 1`
 
 ---
 
